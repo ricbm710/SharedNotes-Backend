@@ -1,0 +1,18 @@
+install node modules:
+* npm init -y (yes to all)
+
+install Express
+* npm i express
+
+install typeScript
+* npm install -D typescript ts-node-dev @types/node @types/express
+
+create tsconfig.json
+* npx tsc --init
+
+* create src folder
+* create index.ts
+* commented this out because it was impeding to import express //"verbatimModuleSyntax": true
+* quick test: npx ts-node src/index.ts
+
+* create gitignore & push to git
