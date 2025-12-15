@@ -19,3 +19,6 @@ create tsconfig.json
 
 create database in Dbeaver with Chatgpt
 * create db and sql scripts. One for creating, one for seeding data
+
+create typeORM connection
+* create entities according to database
