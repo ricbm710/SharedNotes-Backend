@@ -7,10 +7,14 @@
 
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
-    "module": "nodenext",
+    //"module": "nodenext",
+    //"target": "esnext",
+    "target": "ES2021", //typeORM suggested
+    "module": "commonjs", //typeORM suggested
     "esModuleInterop": true,
-    "target": "esnext",
     "types": [],
+    "experimentalDecorators": true, // Required by TypeORM for decorators
+    "emitDecoratorMetadata": true, // Also required by TypeORM for metadata reflection
     // For nodejs:
     // "lib": ["esnext"],
     // "types": ["node"],

@@ -12,7 +12,19 @@ create tsconfig.json
 
 * create src folder
 * create index.ts
-* commented this out because it was impeding to import express //"verbatimModuleSyntax": true
+* commented this out because it wasn't allowing to import express //"verbatimModuleSyntax": true
 * quick test: npx ts-node src/index.ts
 
 * create gitignore & push to git
+
+create database in Dbeaver with Chatgpt
+* create db and sql scripts. One for creating, one for seeding data
+
+create typeORM connection
+* create entities according to database
+* added "experimentalDecorators": true, "emitDecoratorMetadata": true in tsconfig 
+* create env file with db credentials
+* create data-source file
+* install cors for index file configuration
+* modify index.ts so it initialize db connection with data-source
+* create "dev" script in package.json
