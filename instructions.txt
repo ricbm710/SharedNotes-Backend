@@ -22,3 +22,6 @@ create database in Dbeaver with Chatgpt
 
 create typeORM connection
 * create entities according to database
+* added "experimentalDecorators": true, "emitDecoratorMetadata": true in tsconfig 
+* create env file with db credentials
+* create data-source file
