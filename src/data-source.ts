@@ -3,10 +3,10 @@ import dotenv from "dotenv";
 // TypeORM
 import { DataSource } from "typeorm";
 // entities
-import { Note } from "../entities/Note";
-import { Request } from "../entities/Request";
-import { Section } from "../entities/Section";
-import { User } from "../entities/User";
+import { Note } from "./entities/Note";
+import { Request } from "./entities/Request";
+import { Section } from "./entities/Section";
+import { User } from "./entities/User";
 
 //required for reading env file
 dotenv.config();

@@ -28,3 +28,4 @@ create typeORM connection
 * install cors for index file configuration
 * modify index.ts so it initialize db connection with data-source
 * create "dev" script in package.json
+

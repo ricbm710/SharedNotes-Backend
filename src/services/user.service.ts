@@ -1,5 +1,5 @@
 // data source
-import { AppDataSource } from "../src/data-source";
+import { AppDataSource } from "../data-source";
 // entities
 import { User } from "../entities/User";
 // dtos
